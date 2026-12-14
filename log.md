@@ -33,4 +33,5 @@
 - 2026-11-27 · __ · recap 2: the problem as 8 equations in LaTeX; one real epoch through them (ρ cleaned, round 1 from the Earth's centre moves 7,572,777 m vs exact 6,370,210 m, Earth turn +28.34 m, residuals up to 14 m, error 12.34 m); cold 5 vs warm 2 rounds; whole drive: my RMSE __ m (mean __, largest __) · hard part: ...
 - 2026-11-28 · __ · 3.5 Google RMSE __ m vs mine __ m; X, Y, Z → latitude/longitude/height derived (atan2, p, latitude repeated 5 rounds, exact round trip; angle at the centre 20.6 km off, plain arctan 180° off) · hard part: coordinate transformation from x,y,z to lat,lon,height
 - 2026-12-12 · 75 min · own dot, mat_vec, mat_mat (no @), shape rule, F @ F predict · velocity row of F, break counting, axis
+- 2026-12-14 · 40 min · levelling runs → A and l ("to" minus "from"), transpose, AᵀA and Aᵀl by hand and in NumPy, 3-point network solved · AᵀA (0,0) slip (count runs per point), axis (named axis disappears), shape vs len vs size
   
