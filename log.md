@@ -34,5 +34,5 @@
 - 2026-11-28 · __ · 3.5 Google RMSE __ m vs mine __ m; X, Y, Z → latitude/longitude/height derived (atan2, p, latitude repeated 5 rounds, exact round trip; angle at the centre 20.6 km off, plain arctan 180° off) · hard part: coordinate transformation from x,y,z to lat,lon,height
 - 2026-12-12 · 75 min · own dot, mat_vec, mat_mat (no @), shape rule, F @ F predict · velocity row of F, break counting, axis
 - 2026-12-14 · 40 min · levelling runs → A and l ("to" minus "from"), transpose, AᵀA and Aᵀl by hand and in NumPy, 3-point network solved · AᵀA (0,0) slip (count runs per point), axis (named axis disappears), shape vs len vs size
-- 2026-12-15 · __ min · normal equations derived (vᵀv → min gives Aᵀv = 0, then AᵀA·h = Aᵀl), 2 × 2 inverse by hand, residuals and checks, two networks solved in NumPy · N off-diagonal sign (+1 "to" × −1 "from" = −1), axis shapes, broadcasting (4,1) − (4,) gives 4 × 4
+- 2026-12-15 · 50 min · normal equations derived (vᵀv → min gives Aᵀv = 0, then AᵀA·h = Aᵀl), 2 × 2 inverse by hand, residuals and checks, two networks solved in NumPy · N off-diagonal sign (+1 "to" × −1 "from" = −1), axis shapes, broadcasting (4,1) − (4,) gives 4 × 4
   
