@@ -36,4 +36,5 @@
 - 2026-12-14 · 40 min · levelling runs → A and l ("to" minus "from"), transpose, AᵀA and Aᵀl by hand and in NumPy, 3-point network solved · AᵀA (0,0) slip (count runs per point), axis (named axis disappears), shape vs len vs size
 - 2026-12-15 · 50 min · normal equations derived (vᵀv → min gives Aᵀv = 0, then AᵀA·h = Aᵀl), 2 × 2 inverse by hand, residuals and checks, two networks solved in NumPy · N off-diagonal sign (+1 "to" × −1 "from" = −1), axis shapes, broadcasting (4,1) − (4,) gives 4 × 4
 - 2026-12-16 · 45 min · own adjust(A, l): input guards (len(l) = rows, runs ≥ unknowns), returns h, v, vᵀv, redundancy; report() tested on 4 networks; least squares with one unknown = the mean · equations → matrix rows (column order = order of unknowns), return/unpack order
+- 2026-12-17 · 50 min · straight-line fit with my own adjust(): receiver clock b = b0 + drift·t, line_A(t) builds A (column of 1s, column of times), 10-epoch fit b0 30.013 m, drift −1.501 m/s, predicted b at 12 s · calculator typo in Aᵀl (the Aᵀv check catches it), argmax for which epoch
   
