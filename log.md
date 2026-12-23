@@ -39,4 +39,5 @@
 - 2026-12-17 · 50 min · straight-line fit with my own adjust(): receiver clock b = b0 + drift·t, line_A(t) builds A (column of 1s, column of times), 10-epoch fit b0 30.013 m, drift −1.501 m/s, predicted b at 12 s · calculator typo in Aᵀl (the Aᵀv check catches it), argmax for which epoch
 - 2026-12-18 · 90 min · real levelling network with two benchmarks (known heights moved into l), N by counting, loop misclosures, own adjust() on 6 runs and 3 points, planted booking error found by the loops · typo l[2]=l[0]-H_B (residuals of 61 m mean stop), loop signs for runs walked backwards, diagonal = runs touching the point
 - 2026-12-19 · 65 min · Week 10 mini-test 8/20 (pass 16): A, N by counting, inverse and own adjust right; lost on l sign for a run ending at a benchmark, 1-D shapes, axis, t passed as b. Fixes F1–F7 on new numbers all correct (30 min) · hard: signs and set-up under time
+- 2026-12-23 · 45 + 50 min · Part 1: week 10 repeat on new numbers, all correct. Part 2: own build_A_l, every sign right, code not finished · hard: enumerate, and making it modular (looking names up instead of typing them in), both added to Thursday's retake
   
