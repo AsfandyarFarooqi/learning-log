@@ -42,4 +42,5 @@
 - 2026-12-23 · 45 + 50 min · Part 1: week 10 repeat on new numbers, all correct. Part 2: own build_A_l, every sign right, code not finished · hard: enumerate, and making it modular (looking names up instead of typing them in), both added to Thursday's retake
 - 2026-12-24 · 90 min · week 10 retake 18/20, passed (Saturday 8/20): every l sign right, clock line right; build_A_l understood with help, own version tomorrow · hard: what l[i] is, and getting a height by its name (known[start])
 - 2026-12-25 · 120 min (test took 80 minutes and part 2 took 40 minutes) · build test 8½/10: wrote build_A_l alone, then find_unknowns and read_runs; weighted mean on paper 9/10 · hard: what a typo in a point name does, weight of a very bad sensor (64/6400, not 6400/64)
+- 2026-12-26 · 120 min · weights in a levelling network: N and AᵀPl on paper, then adjust_w and read_runs_sigma in code, found the bad run with v/σ; all correct · hard: where A, P and the numbers in N come from, what v/σ means
   
