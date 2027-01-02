@@ -46,5 +46,7 @@
 - 2026-12-29 · 125 min · bridge report with σ for every height, bad run found with v/σ, σ checked with 1000 simulated surveys · hard: which line goes inside the loop, and 3d
 - 2026-12-30 · 165 min · σ of a difference, mini-test on week 11: 15½ of 20 · hard: weights, σ of a run or of a height, when something has moved
 - 2027-01-01 · 95 min · repeat of week 11 about 8½/10, week 11 closed; rotation matrix on paper from an own drawing, also for a negative angle · hard: the weight of a way with several runs (1 divided by the sum of the variances)
+- 2027-01-02 · 50 min · every angle incl. negative ones (quadrants), the way back with Rᵀ, own rotation function, wrong line in a robot's log found on the map; 3a to 3c all correct · hard: correcting the wrong line in code (missing comma), what a minus in cos θ and sin θ means
+
 
   
